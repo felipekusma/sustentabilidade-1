@@ -1,0 +1,91 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    transition: 0.3s; /* Suaviza a mudança de cor do JS */
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: #b30000; /* Vermelho que você gosta */
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#btn-interativo {
+    background: white;
+    color: #b30000;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Capa (Hero Section) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #ff4d4d; /* Tom de vermelho mais claro para contraste */
+}
+
+/* Cards dos Slides */
+.slide-card {
+    background: white;
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 8px solid #b30000; /* Detalhe em vermelho */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.slide-card h2 {
+    color: #b30000;
+    margin-bottom: 15px;
+}
+
+.slide-card ul {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+/* Responsividade (Mobile e Tablet) */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 2rem; }
+    .slide-card { padding: 15px; }
+}
